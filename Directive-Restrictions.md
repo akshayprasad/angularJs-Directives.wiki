@@ -54,3 +54,26 @@
 	   }
 	});
     ```
+
+3) E(Element):<br/>
+   HTML looks like this:
+    ```js
+       <user username="User" avatar="Human" reputation="Humanity"></user>
+    ```
+ 
+    Directive looks like this:
+    ```js
+         app.directive("user", function() {
+	    return {
+        	restrict: 'E',
+	        link: function(scope, element, attrs) {
+        	    scope.username = attrs.username;
+	            scope.avatar = attrs.avatar;
+	            scope.reputation = attrs.reputation;
+	        },
+	        template: '<div>Username: {{username}}, Avatar: {{avatar}}, Reputation: {{reputation}}</div>'
+	    }
+	});   
+    ```
+
+    

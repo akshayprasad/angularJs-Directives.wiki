@@ -76,4 +76,18 @@
 	});   
     ```
 
+4) M(coMMent):<br/>
+   HTML looks like this:
+   ```js
+     <!-- directive:comment -->
+   ```
     
+    Directive looks like this:
+    ```js
+       app.directive("comment", function() {
+	    return {
+	        restrict: 'M',
+	        template: '<textarea class="comment"></textarea>'
+	    }
+	});
+    ```

@@ -31,16 +31,16 @@
 
 2) C(Class):<br/>
    HTML looks like this:
-   ```js
+    ```js
      <ul>
          <li>User</li>
          <li>Password</li>
          <li class="restricted">Security</li>
          <li class="restricted">Encryption</li>
     </ul>
-   ```
+    ```
  
-       Directive looks like this:
+    Directive looks like this:
     ```js
     app.directive("restricted", function() {
     return {

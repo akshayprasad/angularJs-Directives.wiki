@@ -3,7 +3,7 @@
 ### Directives are defined in the JavaScript file of your AngularJS project and used in the HTML page. It is possible to  
     use AngularJS directives in HTML pages as follows:
 
-<b>1) A(Attribute):<br/></b>
+1) A(Attribute):<br/>
    HTML looks like this:
    ```js
      <ul>
@@ -29,7 +29,7 @@
 	});
     ```
 
-<b>2) C(Class):<br/></b>
+2) C(Class):<br/>
    HTML looks like this:
     ```js
      <ul>
@@ -55,7 +55,7 @@
 	});
     ```
 
-<b>3) E(Element):<br/></b>
+3) E(Element):<br/>
    HTML looks like this:
     ```js
        <user username="User" avatar="Human" reputation="Humanity"></user>
@@ -76,7 +76,7 @@
 	});   
     ```
 
-<b>4) M(coMMent):<br/></b>
+4) M(coMMent):<br/>
    HTML looks like this:
    ```js
      <!-- directive:comment -->
